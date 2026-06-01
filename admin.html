@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>庫存管理 | 聯慶商店免洗餐具</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+    <script defer src="admin.js"></script>
+  </head>
+  <body class="admin-page">
+    <main class="admin-shell">
+      <section class="admin-hero">
+        <p class="eyebrow" data-i18n="adminEyebrow">Inventory Admin</p>
+        <h1 data-i18n="adminTitle">庫存管理</h1>
+        <p data-i18n="adminDesc">
+          直接更新現有庫存、低庫存門檻與建議補貨量。這個頁面是給店家內部使用的。
+        </p>
+        <div class="admin-actions">
+          <a class="button button-secondary" href="index.html" data-i18n="adminBack">回到首頁</a>
+          <button class="button button-primary" type="button" data-refresh data-i18n="adminRefresh">重新整理</button>
+        </div>
+      </section>
+
+      <section class="admin-panel">
+        <label class="admin-token">
+          <span data-i18n="adminTokenLabel">Admin token（若有設定）</span>
+          <input type="password" data-token placeholder="" />
+        </label>
+        <p class="admin-status" data-status data-i18n="adminLoading">載入中…</p>
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th data-i18n="adminThItem">品項</th>
+                <th data-i18n="adminThCategory">類別</th>
+                <th data-i18n="adminThStock">庫存</th>
+                <th data-i18n="adminThReorder">門檻</th>
+                <th data-i18n="adminThTarget">目標</th>
+                <th data-i18n="adminThStatus">狀態</th>
+                <th data-i18n="adminThAction">動作</th>
+              </tr>
+            </thead>
+            <tbody data-table-body></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "lian-ching-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual storefront and inventory admin for Lian Ching Store Disposable Tableware.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

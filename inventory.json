@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cups",
+    "nameZh": "紙杯",
+    "nameEn": "Paper Cups",
+    "categoryZh": "飲品包材",
+    "categoryEn": "Drink Packaging",
+    "stock": 180,
+    "reorderPoint": 100,
+    "targetStock": 180,
+    "unitZh": "包",
+    "unitEn": "packs",
+    "noteZh": "最常補貨的基本品項。",
+    "noteEn": "Fast-moving core item.",
+    "lastUpdated": "2026-06-01T05:26:20.639Z"
+  },
+  {
+    "id": "cutlery",
+    "nameZh": "筷子湯匙叉子組",
+    "nameEn": "Cutlery Sets",
+    "categoryZh": "免洗餐具",
+    "categoryEn": "Disposable Tableware",
+    "stock": 95,
+    "reorderPoint": 50,
+    "targetStock": 140,
+    "unitZh": "組",
+    "unitEn": "sets",
+    "noteZh": "適合早餐店、小吃店與便當店。",
+    "noteEn": "Great for breakfast shops and lunch boxes."
+  },
+  {
+    "id": "lunch-box",
+    "nameZh": "便當盒",
+    "nameEn": "Lunch Boxes",
+    "categoryZh": "外帶包材",
+    "categoryEn": "Takeout Packaging",
+    "stock": 42,
+    "reorderPoint": 40,
+    "targetStock": 120,
+    "unitZh": "箱",
+    "unitEn": "boxes",
+    "noteZh": "大量外帶需求時建議優先補貨。",
+    "noteEn": "Prioritize restocking for high-volume takeout."
+  },
+  {
+    "id": "drink-cups",
+    "nameZh": "飲料杯",
+    "nameEn": "Drink Cups",
+    "categoryZh": "飲品包材",
+    "categoryEn": "Drink Packaging",
+    "stock": 0,
+    "reorderPoint": 40,
+    "targetStock": 120,
+    "unitZh": "箱",
+    "unitEn": "boxes",
+    "noteZh": "目前缺貨，建議立即補進。",
+    "noteEn": "Out of stock right now; restock immediately."
+  },
+  {
+    "id": "bags",
+    "nameZh": "塑膠袋",
+    "nameEn": "Plastic Bags",
+    "categoryZh": "日常包材",
+    "categoryEn": "Daily Packaging",
+    "stock": 74,
+    "reorderPoint": 45,
+    "targetStock": 150,
+    "unitZh": "包",
+    "unitEn": "packs",
+    "noteZh": "接單高峰前補貨會更安心。",
+    "noteEn": "Restock before peak hours for peace of mind."
+  }
+]
